@@ -1,0 +1,27 @@
+name: Public project activity
+on:
+  schedule:
+    - cron: '23 4 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  refresh:
+    if: github.repository == 'afnanjhadwale/afnanjhadwale' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/activity.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - name: Commit changed public statistics
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- ACTIVITY.md assets/activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh contribution chart and public release list"
+            git push origin HEAD:main
+          fi
