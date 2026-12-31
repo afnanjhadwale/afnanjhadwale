@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="434" viewBox="0 0 1100 434" role="img" aria-labelledby="name">
+<title id="name">Illustrative samples at two-second intervals. An isolated high score does nothing. Three consecutive highs start the pump at 10 s. Two lows stop it at 18 s.</title>
+<defs>
+  <linearGradient id="base" x2="1" y2="1"><stop stop-color="#10263a"/><stop offset=".55" stop-color="#0a1929"/><stop offset="1" stop-color="#081220"/></linearGradient>
+  <radialGradient id="light"><stop stop-color="#00bfa5" stop-opacity=".21"/><stop offset="1" stop-color="#00bfa5" stop-opacity="0"/></radialGradient>
+  <linearGradient id="chip" x2=".7" y2="1"><stop stop-color="#2a475b"/><stop offset=".47" stop-color="#132a3b"/><stop offset="1" stop-color="#0b1a2e"/></linearGradient>
+  <linearGradient id="pin" x2="0" y2="1"><stop stop-color="#567e91"/><stop offset=".4" stop-color="#ccede7"/><stop offset="1" stop-color="#476a80"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.05" fill="#87cdd3" opacity=".17"/></pattern>
+  <clipPath id="frame"><rect width="1100" height="434" rx="20"/></clipPath>
+</defs>
+<style>
+@media (prefers-reduced-motion:no-preference) {
+  .signal {animation:travel 5s linear infinite}
+  .led {animation:pulse 3s ease-in-out infinite}
+  @keyframes travel {to {stroke-dashoffset:-430}}
+  @keyframes pulse {50% {opacity:.35}}
+}
+</style>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="1100" height="434" rx="0" fill="url(#base)" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1100" height="434" rx="0" fill="url(#grid)" stroke="none" stroke-width="1"/>
+<text x="39" y="50" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="700" letter-spacing="2" text-anchor="start" fill="#67f4d4">AUTO-MODE TRACE</text>
+<text x="1063" y="50" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="500" letter-spacing="0" text-anchor="end" fill="#acc5d5">EXAMPLE   /   2 s per sample</text>
+<path d="M38 74 H1062" stroke="#30475c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<rect x="573" y="88" width="356" height="279" rx="0" fill="#68f8d4" stroke="none" stroke-width="1" opacity=".063"/>
+<path d="M128 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="128" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">0s</text>
+<path d="M217 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="217" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">2s</text>
+<path d="M306 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="306" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">4s</text>
+<path d="M395 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="395" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">6s</text>
+<path d="M484 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="484" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">8s</text>
+<path d="M573 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="573" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">10s</text>
+<path d="M662 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="662" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">12s</text>
+<path d="M751 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="751" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">14s</text>
+<path d="M840 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="840" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">16s</text>
+<path d="M929 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="929" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">18s</text>
+<path d="M1018 100 V371" stroke="#233c4e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="1018" y="405" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="400" letter-spacing="0" text-anchor="middle" fill="#acc5d5">20s</text>
+<path d="M113 169.6 H1049" stroke="#648195" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="5 7"/>
+<text x="92" y="176.6" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="500" letter-spacing="0" text-anchor="end" fill="#acc5d5">0.60</text>
+<path d="M113 222.4 H1049" stroke="#648195" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="5 7"/>
+<text x="92" y="229.4" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="500" letter-spacing="0" text-anchor="end" fill="#acc5d5">0.40</text>
+<text x="39" y="119" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" letter-spacing="1" text-anchor="start" fill="#acc5d5">SCORE</text>
+<text x="39" y="338" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="19" font-weight="600" letter-spacing="1" text-anchor="start" fill="#acc5d5">PUMP</text>
+<path d="M573 122.5 V353" stroke="#67f4d4" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 6"/>
+<path d="M929 265.1 V353" stroke="#ffbb6b" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 6"/>
+<path d="M128 188.1 L217 137.9 L306 193.4 L395 161.7 L484 135.3 L573 111.5 L662 148.5 L751 188.1 L840 233.0 L929 254.1 L1018 190.7" stroke="#67f4d4" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="128" cy="188.1" r="6.5" fill="#92b9cd" stroke="#081421" stroke-width="2"/>
+<circle cx="217" cy="137.9" r="6.5" fill="#67f4d4" stroke="#081421" stroke-width="2"/>
+<circle cx="306" cy="193.4" r="6.5" fill="#92b9cd" stroke="#081421" stroke-width="2"/>
+<circle cx="395" cy="161.7" r="6.5" fill="#67f4d4" stroke="#081421" stroke-width="2"/>
+<circle cx="484" cy="135.3" r="6.5" fill="#67f4d4" stroke="#081421" stroke-width="2"/>
+<circle cx="573" cy="111.5" r="6.5" fill="#67f4d4" stroke="#081421" stroke-width="2"/>
+<circle cx="573" cy="111.5" r="13" fill="none" stroke="#67f4d4" stroke-width="2" class="led"/>
+<circle cx="662" cy="148.5" r="6.5" fill="#67f4d4" stroke="#081421" stroke-width="2"/>
+<circle cx="751" cy="188.1" r="6.5" fill="#92b9cd" stroke="#081421" stroke-width="2"/>
+<circle cx="840" cy="233.0" r="6.5" fill="#ffbb6b" stroke="#081421" stroke-width="2"/>
+<circle cx="929" cy="254.1" r="6.5" fill="#ffbb6b" stroke="#081421" stroke-width="2"/>
+<circle cx="929" cy="254.1" r="13" fill="none" stroke="#ffbb6b" stroke-width="2" class="led"/>
+<circle cx="1018" cy="190.7" r="6.5" fill="#92b9cd" stroke="#081421" stroke-width="2"/>
+<text x="217" y="114.9" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="600" letter-spacing="0" text-anchor="middle" fill="#f2f9ff">1 high</text>
+<text x="598" y="119" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" letter-spacing="0" text-anchor="start" fill="#67f4d4">3 highs</text>
+<text x="909" y="276" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" letter-spacing="0" text-anchor="end" fill="#ffbb6b">2 lows</text>
+<path d="M128 354 H573 V310 H929 V354 H1018" stroke="#ffbb6b" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="350.5" y="338" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#ffbb6b">OFF</text>
+<text x="751.0" y="344" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#ffbb6b">ON</text>
+<text x="973.5" y="338" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#ffbb6b">OFF</text>
+</g>
+</svg>
