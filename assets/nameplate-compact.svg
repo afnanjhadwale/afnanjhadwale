@@ -15,6 +15,15 @@
   @keyframes travel {to {stroke-dashoffset:-430}}
   @keyframes pulse {50% {opacity:.35}}
 }
+@media(prefers-color-scheme:light){
+  #base stop{stop-color:#e4f2ef}
+  #base stop:first-child{stop-color:#f1f9f4}
+  text[fill="#67f4d4"]{fill:#056055}
+  text[fill="#f2f9ff"]{fill:#0a302e}
+  text[fill="#acc5d5"]:not([font-size="10"]){fill:#2b545b}
+  text[fill="#ffbb6b"]{fill:#ad480c}
+  path[stroke="#67f4d4"]{stroke:#07836b}
+}
 </style>
 <g clip-path="url(#frame)">
 <rect x="0" y="0" width="720" height="310" rx="0" fill="url(#base)" stroke="none" stroke-width="1"/>

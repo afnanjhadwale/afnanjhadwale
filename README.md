@@ -6,6 +6,12 @@
 </p>
 
 <p align="center">
+  <a href="https://afnanjhadwale.github.io/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://afnanjhadwale.github.io/#lab"><strong>Virtual lab</strong></a> &nbsp; · &nbsp;
+  <a href="https://afnanjhadwale.github.io/#notes">Engineering notes</a> &nbsp; · &nbsp;
+  <a href="ACTIVITY.md">Recent work</a>
+</p>
+<p align="center">
   <strong>Open to firmware and IoT internships</strong><br>
   ECE, Class of 2027 &nbsp; · &nbsp; Sir M. Visvesvaraya Institute of Technology, Bengaluru<br>
   <a href="mailto:afnanjhadwale@gmail.com">afnanjhadwale@gmail.com</a> &nbsp; · &nbsp;
@@ -14,9 +20,23 @@
 
 I write C and C++ for microcontrollers and Linux boards. I work on the decisions a device makes locally, from filtering a noisy sensor reading to keeping a pump under control when Wi-Fi drops.
 
+## Try the virtual lab
+
+[![ESP32 board guide and browser experiments](assets/lab.svg)](https://afnanjhadwale.github.io/#lab)
+
+| Change an input | Watch what happens |
+| --- | --- |
+| [Irrigation](https://afnanjhadwale.github.io/#lab-pump) · [Plant Health](https://afnanjhadwale.github.io/#lab-leaf) | Interrupt a watering cycle with rain or compare two recorded scans of the same leaf. |
+| [GPIO](https://afnanjhadwale.github.io/#lab-gpio) · [PWM](https://afnanjhadwale.github.io/#lab-pwm) | Toggle one bit of a port mask or adjust a waveform’s duty cycle. |
+| [Appliances](https://afnanjhadwale.github.io/#lab-voice) · [MQTT](https://afnanjhadwale.github.io/#lab-mqtt) | Try a gesture or see why a remote command can disappear after a sensor update. |
+
+The [six browser experiments](https://github.com/afnanjhadwale/afnanjhadwale.github.io) use simulations and saved examples. No board or installation required.
+
 ## Smart irrigation on the ESP32
 
 Our [final-year project](https://github.com/afnanjhadwale/Major_project) supports five crops. The ESP32 runs a watering model locally. A Flask dashboard tracks tank levels and sensor history, and a separate PyTorch model checks leaf photos.
+
+The team’s [INT8 test results](https://afnanjhadwale.github.io/Major_project/) show **97 correct decisions in 100**. All three errors were missed watering cases.
 
 **Why wait before switching on the pump?** A single spike could start an unnecessary cycle. Every two seconds, the controller checks the model’s score. Three consecutive scores **at or above 0.60** allow a start. Two **at or below 0.40** stop the pump.
 
@@ -54,6 +74,8 @@ An invalid distance [blocks a new start](https://github.com/afnanjhadwale/Major_
 
 ## More hardware projects
 
+[12 peripheral topics](https://github.com/afnanjhadwale/ARM_CORTEX) · [4 relay channels](https://afnanjhadwale.github.io/#lab-voice) · [5 crop profiles](https://github.com/afnanjhadwale/Major_project) · [3 hackathons](https://afnanjhadwale.github.io/#note-6)
+
 <p align="center">
   <a href="https://github.com/afnanjhadwale/Embedded-Linux-Smart-Home"><img src="assets/linux.svg" width="32%" alt="Embedded Linux on the Cortex-A5"></a>
   <a href="https://github.com/afnanjhadwale/ESP32_Voice_-_Gesture_HomeAutomation"><img src="assets/gestures.svg" width="32%" alt="ESP32 voice and gesture control"></a>
@@ -84,7 +106,24 @@ I wrote register-level examples for the LPC1768 across 12 topics. A good place t
 | :--- | :--- |
 | [Smart India Hackathon 2025](https://github.com/afnanjhadwale/SIH2025_AgroSmart) | A [multilingual dashboard](https://github.com/afnanjhadwale/SIH2025_AgroSmart/blob/ab49529ddb07a9c1e227f16ba68e38308ed4b29c/script.js#L314-L333) shows simulated readings in English, Hindi and Nepali. |
 | [DSATM](https://github.com/afnanjhadwale/Hackathon_DSATM) | One ESP32 hosts the dashboard and [saves the farmer’s settings to flash](https://github.com/afnanjhadwale/Hackathon_DSATM/blob/main/main.c#L952-L973) so they survive a reboot. |
-| [KLE](https://github.com/afnanjhadwale/Hackathon_KLE_CKD) | A field node [posts readings over Wi-Fi](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/Field_node.c#L255-L319) to a [second ESP32](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/home_node.c#L484-L514), then enters deep sleep for ten minutes. |
+| [KLE](https://github.com/afnanjhadwale/Hackathon_KLE_CKD) | As team lead and embedded developer, I worked on a two-board design. A field node [posts readings over Wi-Fi](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/Field_node.c#L255-L319) to a [second ESP32](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/home_node.c#L484-L514), then enters deep sleep for ten minutes. |
+
+## Engineering notes
+
+[When a sensor spikes](https://afnanjhadwale.github.io/#note-1) · [Losing Wi-Fi](https://afnanjhadwale.github.io/#note-2) · [One byte, eight LEDs](https://afnanjhadwale.github.io/#note-3) · [MQTT overrides](https://afnanjhadwale.github.io/#note-4) · [Gesture thresholds](https://afnanjhadwale.github.io/#note-5) · [Three AgroSmart designs](https://afnanjhadwale.github.io/#note-6)
+
+[![Browser lab tests](https://github.com/afnanjhadwale/afnanjhadwale.github.io/actions/workflows/lab.yml/badge.svg)](https://github.com/afnanjhadwale/afnanjhadwale.github.io/actions/workflows/lab.yml)
+[![Smart irrigation tests](https://github.com/afnanjhadwale/Major_project/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanjhadwale/Major_project/actions/workflows/tests.yml)
+[![ESP32 build](https://github.com/afnanjhadwale/ESP32_Voice_-_Gesture_HomeAutomation/actions/workflows/firmware.yml/badge.svg)](https://github.com/afnanjhadwale/ESP32_Voice_-_Gesture_HomeAutomation/actions/workflows/firmware.yml)
+
+<details>
+<summary><strong>Contributions, languages and releases</strong></summary>
+
+[![Animated GitHub activity and project language breakdown](assets/activity.svg)](ACTIVITY.md)
+
+[Recent pushes and releases](ACTIVITY.md) · Updated weekly from GitHub’s public data.
+
+</details>
 
 <details>
 <summary><strong>Tools, coursework and training</strong></summary>
