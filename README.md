@@ -83,8 +83,8 @@ I wrote register-level examples for the LPC1768 across 12 topics. A good place t
 | Project | Design choice |
 | :--- | :--- |
 | [Smart India Hackathon 2025](https://github.com/afnanjhadwale/SIH2025_AgroSmart) | A [multilingual dashboard](https://github.com/afnanjhadwale/SIH2025_AgroSmart/blob/ab49529ddb07a9c1e227f16ba68e38308ed4b29c/script.js#L314-L333) shows simulated readings in English, Hindi and Nepali. |
-| [DSATM](https://github.com/afnanjhadwale/Hackathon_DSATM) | One ESP32 hosts the dashboard and [saves the farmer’s settings to flash](https://github.com/afnanjhadwale/Hackathon_DSATM/blob/d17e0c58f1fc4fd65cb93857934a54b5f625ae97/main.c#L952-L973) so they survive a reboot. |
-| [KLE](https://github.com/afnanjhadwale/Hackathon_KLE_CKD) | A field node [posts readings over Wi-Fi](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/e4c0f8fa73ecd9b6360d08e559957784df3f6d96/Field_node.c#L255-L319) to a [second ESP32](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/e4c0f8fa73ecd9b6360d08e559957784df3f6d96/home_node.c#L484-L514), then enters deep sleep for ten minutes. |
+| [DSATM](https://github.com/afnanjhadwale/Hackathon_DSATM) | One ESP32 hosts the dashboard and [saves the farmer’s settings to flash](https://github.com/afnanjhadwale/Hackathon_DSATM/blob/main/main.c#L952-L973) so they survive a reboot. |
+| [KLE](https://github.com/afnanjhadwale/Hackathon_KLE_CKD) | A field node [posts readings over Wi-Fi](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/Field_node.c#L255-L319) to a [second ESP32](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/home_node.c#L484-L514), then enters deep sleep for ten minutes. |
 
 <details>
 <summary><strong>Tools, coursework and training</strong></summary>
