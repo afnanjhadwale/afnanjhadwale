@@ -20,11 +20,13 @@
   <a href="https://www.linkedin.com/in/afnan-jhadwale-b05a05349/">LinkedIn</a>
 </p>
 
-I write embedded C and C++ for ARM and ESP32 boards. In our [smart irrigation project](https://github.com/afnanjhadwale/Major_project), the ESP32 keeps making watering decisions when Wi-Fi drops. [Try the rain and low-tank cutoffs](https://afnanjhadwale.github.io/#lab-pump).
+I write embedded C and C++ for ARM and ESP32 microcontrollers. I reduced touchscreen wiring from **14 to 8 connections (43% fewer)** by sharing SPI lines and alternating display and touch transfers.
+
+[Explore the ARM peripheral examples](https://github.com/afnanjhadwale/ARM_CORTEX#build-and-check-the-peripheral-examples) · [Trace the FreeRTOS network task](https://github.com/afnanjhadwale/Major_project/blob/main/pump_controller/net_link.h) · [Try automatic watering](https://afnanjhadwale.github.io/#lab-pump)
 
 **[Current internship](https://afnanjhadwale.github.io/#experience) · Sep 2026–present · Extended through April 2027**
 
-I write sensor test firmware with **ESP-IDF and Arduino IDE** and run quality checks on ESP32-S3 and Arduino Uno boards, camera and audio modules, and displays. I use serial logs and I²C scans to check which devices respond.
+I write sensor test firmware with **ESP-IDF and Arduino IDE** and perform hardware testing on ESP32-S3 and Arduino Uno boards, camera and audio modules, and displays. I use serial logs and I²C scans to check which devices respond.
 
 On Raspberry Pi, I’ve used **OpenCV and MediaPipe** to track hands, fingers and body poses. I’ve also explored color detection, optical character recognition (OCR) and local generative AI with Ollama.
 
@@ -48,7 +50,7 @@ Our [final-year project](https://github.com/afnanjhadwale/Major_project) support
 
 The team’s [INT8 test results](https://afnanjhadwale.github.io/Major_project/) show **97 correct decisions in 100**. All three errors were missed watering cases.
 
-**Why wait before switching on the pump?** A single spike could start an unnecessary cycle. Every two seconds, the controller checks the model’s score. Three consecutive scores **at or above 0.60** allow a start. Two **at or below 0.40** stop the pump.
+**Why wait before switching on the pump?** A single spike could start an unnecessary cycle. In automatic mode, the controller checks the model’s score every two seconds. Three consecutive scores **at or above 0.60** allow a start if the tank, rain and timing checks pass. Two **at or below 0.40** stop the pump.
 
 <a href="https://github.com/afnanjhadwale/Major_project/blob/0244afe4d7ad4ed9df763e156e576844552f794f/pump_controller/pump_controller.ino#L287-L328">
   <picture>
@@ -60,7 +62,7 @@ The team’s [INT8 test results](https://afnanjhadwale.github.io/Major_project/)
 <details>
 <summary><strong>What if it starts raining at 12 seconds?</strong></summary>
 
-The watering score is still high, but the [rain check](https://github.com/afnanjhadwale/Major_project/blob/0244afe4d7ad4ed9df763e156e576844552f794f/pump_controller/pump_controller.ino#L301-L307) takes priority. If the rain sensor reads at least 30% wetness at that sample, the controller stops the automatic run at **12 seconds**. The [rest timer](https://github.com/afnanjhadwale/Major_project/blob/0244afe4d7ad4ed9df763e156e576844552f794f/pump_controller/pump_controller.ino#L249-L259) then prevents another automatic start for at least a minute.
+The watering score is still high, but the [rain check](https://github.com/afnanjhadwale/Major_project/blob/0244afe4d7ad4ed9df763e156e576844552f794f/pump_controller/pump_controller.ino#L301-L307) takes priority. If the rain sensor reads at least 30% wetness at that sample, the controller stops the automatic run at **12 seconds**. A timed manual run bypasses the model and rain checks. The [rest timer](https://github.com/afnanjhadwale/Major_project/blob/0244afe4d7ad4ed9df763e156e576844552f794f/pump_controller/pump_controller.ino#L249-L259) then prevents another automatic start for at least a minute.
 
 </details>
 
@@ -106,9 +108,11 @@ The Bluetooth command `fan on 5` starts a five-minute timer. With the MPU6050, a
 
 ### [ARM Cortex-M3 in bare-metal C](https://github.com/afnanjhadwale/ARM_CORTEX)
 
-I used the LPC1768 manual to configure peripherals through memory-mapped registers, then checked the results on hardware. The UART example reads a byte, prints it on the LCD and echoes it back to the terminal until it receives a period.
+I used the LPC1768 manual to configure peripherals through memory-mapped registers. The UART example reads a byte, prints it on the LCD and echoes it back to the terminal until it receives a period.
 
-[UART echo](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/10.%20UART/UART_RX_TX.c#L13-L24) · [12-bit ADC](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/4.%20ADC/ADC_TEMP_SENSOR.c#L13-L41) · [SPI display](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/11.%20SPI/SPI_DECODE.C#L7-L33) · [I²C EEPROM](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/13.%20I2C/I2C.c#L74-L116)
+[UART echo](https://github.com/afnanjhadwale/ARM_CORTEX/blob/main/10.%20UART/UART_RX_TX.c) · [12-bit ADC](https://github.com/afnanjhadwale/ARM_CORTEX/blob/main/4.%20ADC/ADC_TEMP_SENSOR.c) · [SPI display](https://github.com/afnanjhadwale/ARM_CORTEX/blob/main/11.%20SPI/SPI_DECODE.C) · [I²C EEPROM](https://github.com/afnanjhadwale/ARM_CORTEX/blob/main/13.%20I2C/I2C.c)
+
+[Build five LPC1768 examples with Keil](https://github.com/afnanjhadwale/ARM_CORTEX#build-and-check-the-peripheral-examples) · [Inspect simulated I²C faults and UART checks](https://github.com/afnanjhadwale/ARM_CORTEX/blob/main/tests/host/test_peripherals.c)
 
 ## AgroSmart at three hackathons in 2025
 
@@ -122,6 +126,7 @@ I used the LPC1768 manual to configure peripherals through memory-mapped registe
 
 [When a sensor spikes](https://afnanjhadwale.github.io/#note-1) · [Losing Wi-Fi](https://afnanjhadwale.github.io/#note-2) · [One byte, eight LEDs](https://afnanjhadwale.github.io/#note-3) · [MQTT overrides](https://afnanjhadwale.github.io/#note-4) · [Gesture thresholds](https://afnanjhadwale.github.io/#note-5) · [Three AgroSmart designs](https://afnanjhadwale.github.io/#note-6)
 
+[![ARM peripheral checks](https://github.com/afnanjhadwale/ARM_CORTEX/actions/workflows/peripherals.yml/badge.svg)](https://github.com/afnanjhadwale/ARM_CORTEX/actions/workflows/peripherals.yml)
 [![Browser lab tests](https://github.com/afnanjhadwale/afnanjhadwale.github.io/actions/workflows/lab.yml/badge.svg)](https://github.com/afnanjhadwale/afnanjhadwale.github.io/actions/workflows/lab.yml)
 [![Smart irrigation tests](https://github.com/afnanjhadwale/Major_project/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanjhadwale/Major_project/actions/workflows/tests.yml)
 [![ESP32 build](https://github.com/afnanjhadwale/ESP32_Voice_-_Gesture_HomeAutomation/actions/workflows/firmware.yml/badge.svg)](https://github.com/afnanjhadwale/ESP32_Voice_-_Gesture_HomeAutomation/actions/workflows/firmware.yml)
