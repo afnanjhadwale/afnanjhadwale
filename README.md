@@ -14,10 +14,10 @@
   <a href="ACTIVITY.md">Recent work</a>
 </p>
 <p align="center">
-  <strong>Embedded Systems Intern · Firmware and hardware testing</strong><br>
+  <strong>Embedded Systems Intern at TIF Labs Pvt. Ltd.</strong><br>
   ECE, Class of 2027 &nbsp; · &nbsp; Sir M. Visvesvaraya Institute of Technology, Bengaluru<br>
   <a href="mailto:afnanjhadwale@gmail.com">afnanjhadwale@gmail.com</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/afnanjhadwale-b05a05349/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/afnan-jhadwale-b05a05349/">LinkedIn</a>
 </p>
 
 I write embedded C and C++ for ARM and ESP32 boards. In our [smart irrigation project](https://github.com/afnanjhadwale/Major_project), the ESP32 keeps making watering decisions when Wi-Fi drops. [Try the rain and low-tank cutoffs](https://afnanjhadwale.github.io/#lab-pump).
@@ -153,4 +153,4 @@ At a five-day MS Innovations workshop, I assembled a **5-inch FPV quadcopter**, 
 
 ---
 
-**Working on firmware or connected devices?** [Email me](mailto:afnanjhadwale@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/afnanjhadwale-b05a05349/).
+**Working on firmware or connected devices?** [Email me](mailto:afnanjhadwale@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/afnan-jhadwale-b05a05349/).
