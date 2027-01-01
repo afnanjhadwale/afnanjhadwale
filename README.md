@@ -13,16 +13,19 @@
   <a href="ACTIVITY.md">Recent work</a>
 </p>
 <p align="center">
-  <strong>Open to firmware and IoT internships</strong><br>
+  <strong>Embedded Systems Intern · Firmware and hardware testing</strong><br>
   ECE, Class of 2027 &nbsp; · &nbsp; Sir M. Visvesvaraya Institute of Technology, Bengaluru<br>
   <a href="mailto:afnanjhadwale@gmail.com">afnanjhadwale@gmail.com</a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/afnanjhadwale-b05a05349/">LinkedIn</a>
 </p>
 
-I write C and C++ for microcontrollers and Linux boards. In our irrigation system, the ESP32 keeps making watering decisions when Wi-Fi drops. [See how it handles rain and a low tank](https://afnanjhadwale.github.io/#lab-pump).
+I write embedded C and C++ for ARM and ESP32 boards. In our [smart irrigation project](https://github.com/afnanjhadwale/Major_project), the ESP32 keeps making watering decisions when Wi-Fi drops. [Try the rain and low-tank cutoffs](https://afnanjhadwale.github.io/#lab-pump).
 
-**Embedded Systems Intern · TIF Labs Pvt. Ltd.** &nbsp; · &nbsp; Sep–Dec 2026<br>
-I worked on firmware for IoT prototypes, connected sensors and actuators to microcontrollers, and helped test, debug and document the hardware.
+**[Current internship](https://afnanjhadwale.github.io/#experience) · Sep 2026–present · Extended through April 2027**
+
+I write sensor test firmware with **ESP-IDF and Arduino IDE** and run quality checks on ESP32-S3 and Arduino Uno boards, camera and audio modules, and displays. I use serial logs and I²C scans to check which devices respond.
+
+On Raspberry Pi, I’ve used **OpenCV and MediaPipe** to track hands, fingers and body poses. I’ve also explored color detection, optical character recognition (OCR) and local generative AI with Ollama.
 
 **2025 hackathons** &nbsp; · &nbsp; [DSATM · Top 4 of 164 teams](https://github.com/afnanjhadwale/Hackathon_DSATM) &nbsp; · &nbsp; [KLE · Top 10 of 86 teams](https://github.com/afnanjhadwale/Hackathon_KLE_CKD)
 
@@ -134,9 +137,10 @@ I used the LPC1768 manual to configure peripherals through memory-mapped registe
 <details>
 <summary><strong>Hardware, debugging and training</strong></summary>
 
-- **Firmware** · Embedded C, C++, STM32, LPC1768, ESP32, Arduino, FreeRTOS
-- **Debugging** · ST-Link, STM32CubeIDE, Keil µVision, serial logs, oscilloscope, multimeter
-- **Interfaces** · GPIO, ADC, PWM, UART, SPI, I²C, Bluetooth, LoRa, Wi-Fi, MQTT
+- **Firmware** · Embedded C, C++, LPC1768, ESP32-S3, ESP-IDF, Arduino IDE, basic STM32 experiments
+- **Debugging** · JTAG, SWD, ST-Link, STM32CubeIDE, Keil µVision, serial logs, oscilloscope, multimeter
+- **Hardware** · PCB design, KiCad, sensor interfacing, camera and audio modules, I²C and SPI displays
+- **Interfaces** · GPIO, ADC, PWM, UART, SPI, I²C, Bluetooth, Wi-Fi, MQTT, HTTP
 - **Software** · Embedded Linux, POSIX threads, MRAA, Python, Flask, SQLite, Edge Impulse, PyTorch, Git
 - **Workshops** · LPC1768 at Cranes Varsity, embedded Linux at PHYTEC, Embedded C, FreeRTOS and KiCad at Pantech.ai, and PCB fabrication at Sir MVIT
 
