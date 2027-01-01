@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://afnanjhadwale.github.io/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://afnanjhadwale.github.io/#experience">Experience</a> &nbsp; · &nbsp;
   <a href="https://afnanjhadwale.github.io/#lab"><strong>Virtual lab</strong></a> &nbsp; · &nbsp;
   <a href="https://afnanjhadwale.github.io/#notes">Engineering notes</a> &nbsp; · &nbsp;
   <a href="ACTIVITY.md">Recent work</a>
@@ -18,7 +19,12 @@
   <a href="https://www.linkedin.com/in/afnanjhadwale-b05a05349/">LinkedIn</a>
 </p>
 
-I write C and C++ for microcontrollers and Linux boards. I work on the decisions a device makes locally, from filtering a noisy sensor reading to keeping a pump under control when Wi-Fi drops.
+I write C and C++ for microcontrollers and Linux boards. In our irrigation system, the ESP32 keeps making watering decisions when Wi-Fi drops. [See how it handles rain and a low tank](https://afnanjhadwale.github.io/#lab-pump).
+
+**Embedded Systems Intern · TIF Labs Pvt. Ltd.** &nbsp; · &nbsp; Sep–Dec 2026<br>
+I worked on firmware for IoT prototypes, connected sensors and actuators to microcontrollers, and helped test, debug and document the hardware.
+
+**2025 hackathons** &nbsp; · &nbsp; [DSATM · Top 4 of 164 teams](https://github.com/afnanjhadwale/Hackathon_DSATM) &nbsp; · &nbsp; [KLE · Top 10 of 86 teams](https://github.com/afnanjhadwale/Hackathon_KLE_CKD)
 
 ## Try the virtual lab
 
@@ -84,7 +90,7 @@ An invalid distance [blocks a new start](https://github.com/afnanjhadwale/Major_
 
 ### [Embedded Linux smart home](https://github.com/afnanjhadwale/Embedded-Linux-Smart-Home)
 
-On a PHYTEC Rugged Board, my C program reads an AHT25 over I²C and a gas sensor through the ADC. It drives an LED locally and publishes readings to ThingsBoard over MQTT. The dashboard can also send a command back to switch the LED.
+On a PHYTEC Rugged Board A5D2x, my C program reads an AHT25 over I²C and a gas sensor through the ADC. A POSIX thread publishes readings to ThingsBoard. The [telemetry thread](https://github.com/afnanjhadwale/Embedded-Linux-Smart-Home/blob/9ab590a2cc06f893cd23b8b262b8b7734615ce9e/codes/Project.c#L713-L729) and the [LED command handler](https://github.com/afnanjhadwale/Embedded-Linux-Smart-Home/blob/9ab590a2cc06f893cd23b8b262b8b7734615ce9e/codes/Project.c#L348-L364) share a mutex so only one calls the MQTT send function at a time.
 
 [Board and sensors](https://github.com/afnanjhadwale/Embedded-Linux-Smart-Home/blob/main/assets/images/hardware-setup.jpeg) · [I²C read](https://github.com/afnanjhadwale/Embedded-Linux-Smart-Home/blob/9ab590a2cc06f893cd23b8b262b8b7734615ce9e/codes/Project.c#L105-L165) · [MQTT command handler](https://github.com/afnanjhadwale/Embedded-Linux-Smart-Home/blob/9ab590a2cc06f893cd23b8b262b8b7734615ce9e/codes/Project.c#L179-L250)
 
@@ -96,17 +102,17 @@ The Bluetooth command `fan on 5` starts a five-minute timer. With the MPU6050, a
 
 ### [ARM Cortex-M3 in bare-metal C](https://github.com/afnanjhadwale/ARM_CORTEX)
 
-I wrote register-level examples for the LPC1768 across 12 topics. A good place to start is the UART loop. It reads a byte, prints it on the LCD and echoes it back to the terminal until it receives a period.
+I used the LPC1768 manual to configure peripherals through memory-mapped registers, then checked the results on hardware. The UART example reads a byte, prints it on the LCD and echoes it back to the terminal until it receives a period.
 
 [UART echo](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/10.%20UART/UART_RX_TX.c#L13-L24) · [12-bit ADC](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/4.%20ADC/ADC_TEMP_SENSOR.c#L13-L41) · [SPI display](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/11.%20SPI/SPI_DECODE.C#L7-L33) · [I²C EEPROM](https://github.com/afnanjhadwale/ARM_CORTEX/blob/2b0653896cb897789b4b363280dee8c7a6f76e7d/13.%20I2C/I2C.c#L74-L116)
 
-## AgroSmart at three hackathons
+## AgroSmart at three hackathons in 2025
 
 | Project | Design choice |
 | :--- | :--- |
-| [Smart India Hackathon 2025](https://github.com/afnanjhadwale/SIH2025_AgroSmart) | A [multilingual dashboard](https://github.com/afnanjhadwale/SIH2025_AgroSmart/blob/ab49529ddb07a9c1e227f16ba68e38308ed4b29c/script.js#L314-L333) shows simulated readings in English, Hindi and Nepali. |
-| [DSATM](https://github.com/afnanjhadwale/Hackathon_DSATM) | One ESP32 hosts the dashboard and [saves the farmer’s settings to flash](https://github.com/afnanjhadwale/Hackathon_DSATM/blob/main/main.c#L952-L973) so they survive a reboot. |
-| [KLE](https://github.com/afnanjhadwale/Hackathon_KLE_CKD) | As team lead and embedded developer, I worked on a two-board design. A field node [posts readings over Wi-Fi](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/Field_node.c#L255-L319) to a [second ESP32](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/home_node.c#L484-L514), then enters deep sleep for ten minutes. |
+| [DSATM](https://github.com/afnanjhadwale/Hackathon_DSATM)<br>Top 4 of 164 teams | One ESP32 hosts the dashboard and [saves the farmer’s settings to flash](https://github.com/afnanjhadwale/Hackathon_DSATM/blob/main/main.c#L952-L973) so they survive a reboot. |
+| [KLE](https://github.com/afnanjhadwale/Hackathon_KLE_CKD)<br>Top 10 of 86 teams | I led the team and worked on the firmware. A field node [posts readings over Wi-Fi](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/Field_node.c#L255-L319) to a [second ESP32](https://github.com/afnanjhadwale/Hackathon_KLE_CKD/blob/main/home_node.c#L484-L514), then enters deep sleep for ten minutes. |
+| [Smart India Hackathon](https://github.com/afnanjhadwale/SIH2025_AgroSmart)<br>College shortlist | A [multilingual dashboard](https://github.com/afnanjhadwale/SIH2025_AgroSmart/blob/ab49529ddb07a9c1e227f16ba68e38308ed4b29c/script.js#L314-L333) shows simulated readings in English, Hindi and Nepali. |
 
 ## Engineering notes
 
@@ -126,14 +132,17 @@ I wrote register-level examples for the LPC1768 across 12 topics. A good place t
 </details>
 
 <details>
-<summary><strong>Tools, coursework and training</strong></summary>
+<summary><strong>Hardware, debugging and training</strong></summary>
 
-- **Firmware** · Embedded C, C++, Keil µVision, Flash Magic, Arduino IDE, Git
-- **Interfaces** · GPIO, ADC, PWM, UART, SPI, I²C, Bluetooth, Wi-Fi, MQTT
-- **Software** · Embedded Linux, MRAA, Python, Flask, SQLite, JavaScript, Chart.js, Edge Impulse, PyTorch
-- **Training** · Embedded C Programming, Electronics and PCB Fabrication Workshop, Embedded System Design and IoT Masterclass, Microsoft AI Fundamentals, AWS Solutions Architecture Job Simulation via Forage
+- **Firmware** · Embedded C, C++, STM32, LPC1768, ESP32, Arduino, FreeRTOS
+- **Debugging** · ST-Link, STM32CubeIDE, Keil µVision, serial logs, oscilloscope, multimeter
+- **Interfaces** · GPIO, ADC, PWM, UART, SPI, I²C, Bluetooth, LoRa, Wi-Fi, MQTT
+- **Software** · Embedded Linux, POSIX threads, MRAA, Python, Flask, SQLite, Edge Impulse, PyTorch, Git
+- **Workshops** · LPC1768 at Cranes Varsity, embedded Linux at PHYTEC, Embedded C, FreeRTOS and KiCad at Pantech.ai, and PCB fabrication at Sir MVIT
 
-I’m studying FreeRTOS, STM32 and SystemVerilog. [Embedded engineering notes](https://github.com/afnanjhadwale/Embedded-Engineer-Journey)
+At a five-day MS Innovations workshop, I assembled a **5-inch FPV quadcopter**, configured the flight controller in Betaflight and tested it in flight.
+
+[Training and experience](https://afnanjhadwale.github.io/#experience) · [Embedded engineering notes](https://github.com/afnanjhadwale/Embedded-Engineer-Journey)
 
 </details>
 
