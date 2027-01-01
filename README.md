@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://afnanjhadwale.github.io/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://afnanjhadwale.github.io/Afnan_Jhadwale_Embedded_Developer.pdf"><strong>Résumé (PDF)</strong></a> &nbsp; · &nbsp;
   <a href="https://afnanjhadwale.github.io/#experience">Experience</a> &nbsp; · &nbsp;
   <a href="https://afnanjhadwale.github.io/#lab"><strong>Virtual lab</strong></a> &nbsp; · &nbsp;
   <a href="https://afnanjhadwale.github.io/#notes">Engineering notes</a> &nbsp; · &nbsp;
